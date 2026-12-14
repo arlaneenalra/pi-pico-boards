@@ -4003,6 +4003,12 @@
 		(uuid "ab43c1f8-496b-4b4a-9c7c-32755bd0a9ae")
 	)
 	(junction
+		(at 152.4 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "af8611cd-9e7d-4f8e-8f7b-9c4599e5a221")
+	)
+	(junction
 		(at 129.54 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4687,6 +4693,16 @@
 			(type default)
 		)
 		(uuid "8e830e2b-a601-4c90-a3cc-fefc5c0f13b4")
+	)
+	(wire
+		(pts
+			(xy 152.4 110.49) (xy 154.94 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f1b4a55-8aaf-45e3-9545-2be22cfab97b")
 	)
 	(wire
 		(pts
@@ -16368,14 +16384,15 @@
 				)
 			)
 		)
-		(property "Value" "VBUS"
-			(at 154.94 100.33 0)
+		(property "Value" "+3V3"
+			(at 157.48 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "Package_QFP:TQFP-44_10x10mm_P0.8mm"

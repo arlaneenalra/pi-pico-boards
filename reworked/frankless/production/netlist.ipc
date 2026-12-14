@@ -34,27 +34,26 @@ P  NNAMEM000Q /RP2350A/VREG_AVDD
 P  NNAMEM000R /RP2350A/VREG_LX                                                  
 P  NNAMEM000S /RP2350A/~{USB_BOOT}                                              
 P  NNAMEM000T Net-(J10-Pin_1)                                                   
-P  NNAMEM000U Net-(U11-VDD33_{LDO})                                             
-P  NNAMEM000V Net-(U7-USB_DM)                                                   
-P  NNAMEM000W Net-(U7-USB_DP)                                                   
-P  NNAMEM000X unconnected-(J3-DET_A-Pad10)                                      
-P  NNAMEM000Y unconnected-(J3-DET_B-Pad9)                                       
-P  NNAMEM000Z unconnected-(J6-CEC-Pad13)                                        
-P  NNAMEM0010 unconnected-(J6-HOT_PLUG_DET-Pad19)                               
-P  NNAMEM0011 unconnected-(J6-NC-Pad14)                                         
-P  NNAMEM0012 unconnected-(J6-SCL-Pad15)                                        
-P  NNAMEM0013 unconnected-(J6-SDA-Pad16)                                        
-P  NNAMEM0014 unconnected-(J7-PadRN)                                            
-P  NNAMEM0015 unconnected-(S2-Pad3)                                             
-P  NNAMEM0016 unconnected-(U10-32KHZ-Pad1)                                      
-P  NNAMEM0017 unconnected-(U10-~{RST}-Pad4)                                     
-P  NNAMEM0018 unconnected-(U11-DM3--Pad3)                                       
-P  NNAMEM0019 unconnected-(U11-DM4--Pad1)                                       
-P  NNAMEM001A unconnected-(U11-DP3+-Pad4)                                       
-P  NNAMEM001B unconnected-(U11-DP4+-Pad2)                                       
-P  NNAMEM001C unconnected-(U11-~{RESET}{slash}CDP-Pad9)                         
-P  NNAMEM001D unconnected-(USB2-SBU1-PadA8)                                     
-P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)                                     
+P  NNAMEM000U Net-(U7-USB_DM)                                                   
+P  NNAMEM000V Net-(U7-USB_DP)                                                   
+P  NNAMEM000W unconnected-(J3-DET_A-Pad10)                                      
+P  NNAMEM000X unconnected-(J3-DET_B-Pad9)                                       
+P  NNAMEM000Y unconnected-(J6-CEC-Pad13)                                        
+P  NNAMEM000Z unconnected-(J6-HOT_PLUG_DET-Pad19)                               
+P  NNAMEM0010 unconnected-(J6-NC-Pad14)                                         
+P  NNAMEM0011 unconnected-(J6-SCL-Pad15)                                        
+P  NNAMEM0012 unconnected-(J6-SDA-Pad16)                                        
+P  NNAMEM0013 unconnected-(J7-PadRN)                                            
+P  NNAMEM0014 unconnected-(S2-Pad3)                                             
+P  NNAMEM0015 unconnected-(U10-32KHZ-Pad1)                                      
+P  NNAMEM0016 unconnected-(U10-~{RST}-Pad4)                                     
+P  NNAMEM0017 unconnected-(U11-DM3--Pad3)                                       
+P  NNAMEM0018 unconnected-(U11-DM4--Pad1)                                       
+P  NNAMEM0019 unconnected-(U11-DP3+-Pad4)                                       
+P  NNAMEM001A unconnected-(U11-DP4+-Pad2)                                       
+P  NNAMEM001B unconnected-(U11-~{RESET}{slash}CDP-Pad9)                         
+P  NNAMEM001C unconnected-(USB2-SBU1-PadA8)                                     
+P  NNAMEM001D unconnected-(USB2-SBU2-PadB8)                                     
 317+1V1             VIA        MD0118PA00X+043109Y-002570X0236Y0000R000 S3      
 317+1V1             VIA        MD0118PA00X+041830Y-003214X0236Y0000R000 S3      
 317+1V1             VIA        MD0118PA00X+042730Y-001064X0236Y0000R000 S3      
@@ -68,6 +67,7 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 327+1V1             C15   -1          A04X+042555Y-004906X0220Y0244R000 S1      
 327+1V1             C17   -1          A04X+041880Y-001953X0220Y0244R270 S1      
 327+1V1             C18   -1          A04X+041457Y-003252X0220Y0244R180 S1      
+317+3V3             VIA        MD0118PA00X+042067Y+006020X0236Y0000R000 S3      
 317+3V3             VIA        MD0118PA00X+043754Y-004540X0236Y0000R000 S3      
 317+3V3             VIA        MD0118PA00X+037874Y-002323X0236Y0000R000 S3      
 317+3V3             VIA        MD0118PA00X+036063Y-001220X0236Y0000R000 S3      
@@ -98,6 +98,7 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 317+3V3             VIA        MD0118PA00X+038780Y-001929X0236Y0000R000 S3      
 317+3V3             VIA        MD0118PA00X+044732Y-000508X0236Y0000R000 S3      
 317+3V3             VIA        MD0118PA00X+041764Y-004035X0236Y0000R000 S3      
+327+3V3             C39   -2          A01X+041675Y+006427X0220Y0244R000 S2      
 327+3V3             C13   -1          A01X+043275Y-001614X0354Y0374R000 S2      
 327+3V3             R15   -1          A01X+044730Y-000812X0213Y0252R090 S2      
 327+3V3             U7    -1          A01X+041452Y-002464X0344Y0079R000 S2      
@@ -111,7 +112,9 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 327+3V3             U7    -53         A01X+042805Y-002213X0079Y0344R000 S2      
 327+3V3             U7    -54         A01X+042648Y-002213X0079Y0344R000 S2      
 317+3V3             J1    -10   D0394PA00X+047203Y-002433X0669Y0000R000 S0      
+327+3V3             C41   -1          A01X+042665Y+007665X0220Y0244R270 S2      
 327+3V3             C42   -1          A01X+040453Y+007902X0220Y0244R270 S2      
+327+3V3             C40   -2          A01X+041685Y+006024X0220Y0244R000 S2      
 327+3V3             R13   -1          A01X+039600Y+001939X0213Y0252R180 S2      
 327+3V3             C1    -2          A01X+041917Y+002667X0220Y0244R180 S2      
 327+3V3             U6    -8          A01X+041969Y+001262X0748Y0236R000 S2      
@@ -147,6 +150,8 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 327+3V3             U3    -2          A04X+039803Y+002618X0787Y0591R270 S1      
 327+3V3             U3    -2          A04X+039803Y+005098X0787Y1496R270 S1      
 327+3V3             C11   -1          A04X+042646Y+000913X0220Y0244R090 S1      
+327+3V3             U11   -12         A04X+042389Y+006560X0640Y0157R090 S1      
+327+3V3             U11   -13         A04X+042139Y+006560X0640Y0157R090 S1      
 327+3V3             C25   -1          A04X+041480Y-004075X0220Y0244R090 S1      
 327+3V3             C20   -1          A04X+044091Y-003564X0220Y0244R000 S1      
 327+3V3             C23   -1          A04X+043430Y-002253X0220Y0244R270 S1      
@@ -532,39 +537,35 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 327M000Q            U7    -46         A01X+043907Y-002213X0079Y0344R000 S2      
 327M000R            U7    -48         A01X+043593Y-002213X0079Y0344R000 S2      
 327M000R            L2    -2          A01X+043974Y-000214X0394Y0630R000 S2      
-317M000S            VIA        MD0118PA00X+043110Y+004409X0236Y0000R000 S3      
 317M000S            VIA        MD0118PA00X+042736Y+001850X0236Y0000R000 S3      
+317M000S            VIA        MD0118PA00X+043110Y+004409X0236Y0000R000 S3      
 327M000S            R16   -2          A01X+042421Y+001850X0213Y0252R000 S2      
 327M000S            S4    -1          A01X+043585Y+004762X0354Y0492R270 S2      
 327M000S            S4    -2          A01X+045100Y+004762X0354Y0492R270 S2      
 317M000T            J10   -1    D0394PA00X+046085Y-009449X0669Y0669R270 S0      
 327M000T            U10   -6          A04X+040396Y-007549X0768Y0236R270 S1      
-317M000U            VIA        MD0118PA00X+042067Y+006020X0236Y0000R000 S3      
-327M000U            C39   -2          A01X+041675Y+006427X0220Y0244R000 S2      
-327M000U            C40   -2          A01X+041685Y+006024X0220Y0244R000 S2      
-327M000U            U11   -13         A04X+042139Y+006560X0640Y0157R090 S1      
-327M000V            U7    -51         A01X+043120Y-002213X0079Y0344R000 S2      
-327M000V            R19   -2          A01X+042402Y-001071X0181Y0157R090 S2      
-327M000W            U7    -52         A01X+042963Y-002213X0079Y0344R000 S2      
-327M000W            R18   -2          A01X+042087Y-001071X0181Y0157R090 S2      
-327M000X            J3    -10         A01X+039937Y-006324X0472Y0394R270 S2      
-327M000Y            J3    -9          A01X+038481Y-006324X0472Y0394R270 S2      
-327M000Z            J6    -13         A01X+041260Y-008590X0118Y0787R000 S2      
-327M0010            J6    -19         A01X+040079Y-008590X0118Y0787R000 S2      
-327M0011            J6    -14         A01X+041063Y-008590X0118Y0787R000 S2      
-327M0012            J6    -15         A01X+040866Y-008590X0118Y0787R000 S2      
-327M0013            J6    -16         A01X+040669Y-008590X0118Y0787R000 S2      
-327M0014            J7    -RN         A01X+046634Y+006673X0472Y0984R180 S2      
-317M0015            S2    -3    D0315PA00X+036535Y+000276X0512Y0000R090 S0      
-327M0016            U10   -1          A04X+041396Y-009498X0768Y0236R270 S1      
-327M0017            U10   -4          A04X+039896Y-009498X0768Y0236R270 S1      
-327M0018            U11   -3          A04X+041889Y+008637X0640Y0157R090 S1      
-327M0019            U11   -1          A04X+041389Y+008637X0640Y0157R090 S1      
-327M001A            U11   -4          A04X+042139Y+008637X0640Y0157R090 S1      
-327M001B            U11   -2          A04X+041639Y+008637X0640Y0157R090 S1      
-327M001C            U11   -9          A04X+043139Y+006560X0640Y0157R090 S1      
-327M001D            USB2  -A8         A01X+038110Y+004902X0118Y0472R090 S2      
-327M001E            USB2  -B8         A01X+038110Y+006083X0118Y0472R090 S2      
+327M000U            U7    -51         A01X+043120Y-002213X0079Y0344R000 S2      
+327M000U            R19   -2          A01X+042402Y-001071X0181Y0157R090 S2      
+327M000V            U7    -52         A01X+042963Y-002213X0079Y0344R000 S2      
+327M000V            R18   -2          A01X+042087Y-001071X0181Y0157R090 S2      
+327M000W            J3    -10         A01X+039937Y-006324X0472Y0394R270 S2      
+327M000X            J3    -9          A01X+038481Y-006324X0472Y0394R270 S2      
+327M000Y            J6    -13         A01X+041260Y-008590X0118Y0787R000 S2      
+327M000Z            J6    -19         A01X+040079Y-008590X0118Y0787R000 S2      
+327M0010            J6    -14         A01X+041063Y-008590X0118Y0787R000 S2      
+327M0011            J6    -15         A01X+040866Y-008590X0118Y0787R000 S2      
+327M0012            J6    -16         A01X+040669Y-008590X0118Y0787R000 S2      
+327M0013            J7    -RN         A01X+046634Y+006673X0472Y0984R180 S2      
+317M0014            S2    -3    D0315PA00X+036535Y+000276X0512Y0000R090 S0      
+327M0015            U10   -1          A04X+041396Y-009498X0768Y0236R270 S1      
+327M0016            U10   -4          A04X+039896Y-009498X0768Y0236R270 S1      
+327M0017            U11   -3          A04X+041889Y+008637X0640Y0157R090 S1      
+327M0018            U11   -1          A04X+041389Y+008637X0640Y0157R090 S1      
+327M0019            U11   -4          A04X+042139Y+008637X0640Y0157R090 S1      
+327M001A            U11   -2          A04X+041639Y+008637X0640Y0157R090 S1      
+327M001B            U11   -9          A04X+043139Y+006560X0640Y0157R090 S1      
+327M001C            USB2  -A8         A01X+038110Y+004902X0118Y0472R090 S2      
+327M001D            USB2  -B8         A01X+038110Y+006083X0118Y0472R090 S2      
 367N/C              H4         MD1063UA00X+036732Y-011676X1063Y0000R000 S0      
 367N/C              H1         MD1063UA00X+036732Y+015135X1063Y0000R000 S0      
 367N/C              J7         MD0630UA00X+047264Y+007953X0630Y0000R180 S0      
@@ -689,7 +690,6 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 317VBUS             USB1  -5    D0394PA00X+043307Y+012447X0630Y0630R180 S0      
 327VBUS             U2    -5          A01X+041811Y+003740X0522Y0236R270 S2      
 317VBUS             J1    -1    D0394PA00X+046203Y+001567X0669Y0669R000 S0      
-327VBUS             C41   -1          A01X+042665Y+007665X0220Y0244R270 S2      
 327VBUS             C3    -1          A04X+043248Y+013406X0220Y0244R270 S1      
 327VBUS             R33   -1          A04X+040447Y+007913X0213Y0252R180 S1      
 327VBUS             C5    -2          A04X+038169Y+002441X0220Y0244R090 S1      
@@ -699,6 +699,5 @@ P  NNAMEM001E unconnected-(USB2-SBU2-PadB8)
 327VBUS             R20   -2          A04X+036630Y-010165X0213Y0252R090 S1      
 327VBUS             L1    -1          A04X+037421Y+001786X0344Y0374R270 S1      
 327VBUS             U3    -3          A04X+038898Y+002618X0787Y0591R270 S1      
-327VBUS             U11   -12         A04X+042389Y+006560X0640Y0157R090 S1      
 327VBUS             C7    -2          A04X+038079Y+001789X0354Y0374R180 S1      
 999                                                                             
